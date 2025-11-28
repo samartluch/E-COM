@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | ModernShop</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <nav class="navbar">
+            <a href="../index.html" class="logo">Modern<span>Shop</span></a>
+            
+            <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-links">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="categories.html" class="nav-link">Categories</a></li>
+                <li><a href="deals.html" class="nav-link">Deals</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            
+            <div class="nav-icons">
+                <button class="icon-btn" aria-label="Search products"><i class="fas fa-search"></i></button>
+                <button class="icon-btn" aria-label="User account"><i class="fas fa-user"></i></button>
+                <button class="icon-btn" aria-label="Favorites"><i class="fas fa-heart"></i></button>
+                <button class="icon-btn" aria-label="Shopping cart, 0 items">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<main>
+<section class="container" style="margin-top: 40px; margin-bottom: 80px;">
+    <div class="section-title">
+        <h2>Contact Us</h2>
+        <p>We'd love to hear from you! Get in touch with our team.</p>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; margin-bottom: 40px;">
+        <div style="background: white; padding: 30px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05); text-align: center;">
+            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #6366f1, #4f46e5); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 24px; color: white;">
+                <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <h3 style="margin-bottom: 10px;">Visit Us</h3>
+            <p style="color: #64748b;">123 Commerce Street<br>New York, NY 10001</p>
+        </div>
+        
+        <div style="background: white; padding: 30px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05); text-align: center;">
+            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #6366f1, #4f46e5); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 24px; color: white;">
+                <i class="fas fa-phone"></i>
+            </div>
+            <h3 style="margin-bottom: 10px;">Call Us</h3>
+            <p style="color: #64748b;">+1 (555) 123-4567<br>Mon-Fri: 9AM - 6PM</p>
+        </div>
+        
+        <div style="background: white; padding: 30px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05); text-align: center;">
+            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #6366f1, #4f46e5); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 24px; color: white;">
+                <i class="fas fa-envelope"></i>
+            </div>
+            <h3 style="margin-bottom: 10px;">Email Us</h3>
+            <p style="color: #64748b;">info@modernshop.com<br>support@modernshop.com</p>
+        </div>
+    </div>
+
+    <div style="max-width: 600px; margin: 0 auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);">
+        <h3 style="margin-bottom: 20px; text-align: center; color: #6366f1;">Send Us a Message</h3>
+        <form class="contact-form" style="display: flex; flex-direction: column; gap: 20px;">
+            <input type="text" placeholder="Your Name" required style="padding: 15px; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 1rem; font-family: inherit;">
+            <input type="email" placeholder="Your Email" required style="padding: 15px; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 1rem; font-family: inherit;">
+            <textarea placeholder="Your Message" required rows="5" style="padding: 15px; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 1rem; font-family: inherit; resize: vertical;"></textarea>
+            <button class="btn" type="submit">Send Message</button>
+        </form>
+    </div>
+</section>
+</main>
+
+<script src="../main.js"></script>
+<script>
+document.querySelector('.contact-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Thank you for your message! We will get back to you soon.');
+    this.reset();
+});
+</script>
+</body>
+</html>
